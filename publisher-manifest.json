@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "eaa65b9fe6ebda94887f7ced",
+  "owner": "ktndvbp",
+  "repo": "page-09d3b66558d41979889cb87f",
+  "title": "GuGuEx",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "09d3b66558d41979889cb87f",
+      "a": "GuGuEx",
+      "b": "",
+      "entity": "GuGuEx",
+      "brand": "GuGuEx",
+      "separator": "",
+      "path": "index.html",
+      "hash": "99c36773039930119ae5b5033d6f14b9a98d0c4c38a7fe2de6f5bbbca4d72126",
+      "content": {
+        "keyword1": "GuGuEx",
+        "keyword2": "",
+        "primary_entity": "GuGuEx",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "GuGuEx机场套餐包括基础版、旗舰版和团队版。提供每月流量支持、设备在线和解锁服务。查看GuGuEx客户端信息与使用说明。",
+          "AI_DESCRIPTION": "GuGuEx机场套餐包括基础版、旗舰版和团队版。提供每月流量支持、设备在线和解锁服务。查看GuGuEx客户端信息与使用说明。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n        .hero {display: flex;height: 100vh;align-items: center;background: linear-gradient(to right, #e2e8f0, #a5f3f3);position: relative}\n        .hero-left {width: 38%;padding-left: 5%;color: #1e2937}\n        .hero-right {width: 62%;height: 100%;background: #ffffff;display: flex;align-items: center;justify-content: center;font-size: 3.5rem;font-weight: 700;color: #14b8a6;letter-spacing: -2px}\n        .hero-left h2 {font-size: 2.1rem;margin-bottom: 1.2rem;color: #1e2937}\n        .hero-links {margin-top: 2rem;display: flex;gap: 1.5rem;flex-wrap: wrap}\n        .nav-link {color: #14b8a6;text-decoration: none;font-weight: 600;font-size: 1.05rem;padding: 0.5rem 1.2rem;border-radius: 9999px;transition: all 0.3s}\n        .nav-link:hover {background: #14b8a6;color: white}\n        main {padding-top: 20px}\n        h1 {font-size: 2.4rem;text-align: center;margin: 2rem 0 1.5rem;color: #1e2937}\n        .section {max-width: 1100px;margin: 0 auto;padding: 2rem 1rem}\n        .plans {display: flex;flex-direction: column;gap: 1.8rem}\n        .plan-card {background: white;border-radius: 20px;box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);padding: 2rem;transition: transform 0.3s}\n        .plan-card:hover {transform: translateY(-4px)}\n        .featured {border-left: 6px solid #14b8a6}\n        .plan-name {font-size: 1.65rem;margin-bottom: 0.8rem;color: #1e2937}\n        .price {font-size: 1.95rem;font-weight: 700;color: #1e2937;margin: 1rem 0}\n        .annual {color: #64748b;font-size: 1rem;margin-bottom: 1.5rem}\n        .features {list-style: none;padding: 0}\n        .features li {padding: 0.75rem 0;border-bottom: 1px solid #f1f5f9;position: relative;padding-left: 1.4rem}\n        .features li:before {content: \"✓\";position: absolute;left: 0;color: #14b8a6;font-weight: bold}\n        .clients {background: white;border-radius: 20px;box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);padding: 2.5rem}\n        .faq {display: flex;flex-direction: column;gap: 1.2rem}\n        .faq-item {background: white;border-radius: 16px;box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);padding: 1.6rem}\n        .faq-question {font-size: 1.15rem;font-weight: 600;margin-bottom: 0.9rem;color: #1e2937}\n        .faq-answer {color: #475569}\n        @media (max-width: 768px) {\n            .hero {flex-direction: column;height: auto;min-height: 65vh}\n            .hero-left {width: 100%;padding: 2rem 5%}\n            .hero-right {width: 100%;height: 280px;font-size: 2.8rem}\n            h1 {font-size: 2.1rem}\n        }\n    </style><style>\n        .hero {display: flex;height: 100vh;align-items: center;background: linear-gradient(to right, #e2e8f0, #a5f3f3);position: relative}\n        .hero-left {width: 38%;padding-left: 5%;color: #1e2937}\n        .hero-right {width: 62%;height: 100%;background: #ffffff;display: flex;align-items: center;justify-content: center;font-size: 3.5rem;font-weight: 700;color: #14b8a6;letter-spacing: -2px}\n        .hero-left h2 {font-size: 2.1rem;margin-bottom: 1.2rem;color: #1e2937}\n        .hero-links {margin-top: 2rem;display: flex;gap: 1.5rem;flex-wrap: wrap}\n        .nav-link {color: #14b8a6;text-decoration: none;font-weight: 600;font-size: 1.05rem;padding: 0.5rem 1.2rem;border-radius: 9999px;transition: all 0.3s}\n        .nav-link:hover {background: #14b8a6;color: white}\n        main {padding-top: 20px}\n        h1 {font-size: 2.4rem;text-align: center;margin: 2rem 0 1.5rem;color: #1e2937}\n        .section {max-width: 1100px;margin: 0 auto;padding: 2rem 1rem}\n        .plans {display: flex;flex-direction: column;gap: 1.8rem}\n        .plan-card {background: white;border-radius: 20px;box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);padding: 2rem;transition: transform 0.3s}\n        .plan-card:hover {transform: translateY(-4px)}\n        .featured {border-left: 6px solid #14b8a6}\n        .plan-name {font-size: 1.65rem;margin-bottom: 0.8rem;color: #1e2937}\n        .price {font-size: 1.95rem;font-weight: 700;color: #1e2937;margin: 1rem 0}\n        .annual {color: #64748b;font-size: 1rem;margin-bottom: 1.5rem}\n        .features {list-style: none;padding: 0}\n        .features li {padding: 0.75rem 0;border-bottom: 1px solid #f1f5f9;position: relative;padding-left: 1.4rem}\n        .features li:before {content: \"✓\";position: absolute;left: 0;color: #14b8a6;font-weight: bold}\n        .clients {background: white;border-radius: 20px;box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);padding: 2.5rem}\n        .faq {display: flex;flex-direction: column;gap: 1.2rem}\n        .faq-item {background: white;border-radius: 16px;box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);padding: 1.6rem}\n        .faq-question {font-size: 1.15rem;font-weight: 600;margin-bottom: 0.9rem;color: #1e2937}\n        .faq-answer {color: #475569}\n        @media (max-width: 768px) {\n            .hero {flex-direction: column;height: auto;min-height: 65vh}\n            .hero-left {width: 100%;padding: 2rem 5%}\n            .hero-right {width: 100%;height: 280px;font-size: 2.8rem}\n            h1 {font-size: 2.1rem}\n        }\n    </style>\n    <main>\n        <section class=\"hero\">\n            <div class=\"hero-left\">\n                <h1>GuGuEx 高速机场</h1>\n                <p>稳定连接 随时可用</p>\n                <p>多种流量方案可选</p>\n                <div class=\"hero-links\">\n                    <a href=\"#plans\" class=\"nav-link\">套餐</a>\n                    <a href=\"#clients\" class=\"nav-link\">客户端</a>\n                    <a href=\"#faq\" class=\"nav-link\">FAQ</a>\n                </div>\n            </div>\n            <div class=\"hero-right\">\n                GuGuEx\n            </div>\n        </section>\n        <section class=\"section\">\n            <h2>GuGuEx 机场套餐</h2>\n            <div class=\"plans\">\n                <div class=\"plan-card\">\n                    <div class=\"plan-name\">基础版</div>\n                    <div class=\"price\">¥15/月</div>\n                    <div class=\"annual\">按年付仅需 ¥150/年</div>\n                    <ul class=\"features\">\n                        <li>每月 100GB 极速流量</li>\n                        <li>支持 3 台设备同时在线</li>\n                        <li>解锁基础流媒体</li>\n                        <li>普通线路节点池</li>\n                    </ul>\n                </div>\n                <div class=\"plan-card featured\">\n                    <div class=\"plan-name\">旗舰版</div>\n                    <div class=\"price\">¥35/月</div>\n                    <div class=\"annual\">按年付仅需 ¥350/年</div>\n                    <ul class=\"features\">\n                        <li>每月 300GB 极速流量</li>\n                        <li>支持 5 台设备同时在线</li>\n                        <li>全节点原生流媒体解锁</li>\n                        <li>IPLC 专线游戏加速优化</li>\n                        <li>7x24 优先工单支持</li>\n                    </ul>\n                </div>\n                <div class=\"plan-card\">\n                    <div class=\"plan-name\">团队版</div>\n                    <div class=\"price\">¥85/月</div>\n                    <div class=\"annual\">按年付仅需 ¥850/年</div>\n                    <ul class=\"features\">\n                        <li>每月 1000GB 极速流量</li>\n                        <li>支持 20 台设备同时在线</li>\n                        <li>VIP 专属高带宽节点</li>\n                        <li>支持企业定制路由</li>\n                        <li>专属客户经理服务</li>\n                    </ul>\n                </div>\n            </div>\n        </section>\n        <section class=\"section\">\n            <h2>GuGuEx 客户端</h2>\n            <div class=\"clients\">\n                <p>支持 Windows Mac Android iOS</p>\n                <p>提供一键安装包</p>\n                <p>详细使用指南在官网下载页</p>\n            </div>\n        </section>\n        <section class=\"section\" id=\"faq\">\n            <h2>常见问题</h2>\n            <div class=\"faq\">\n                <div class=\"faq-item\">\n                    <div class=\"faq-question\">1. 如何选择套餐？</div>\n                    <div class=\"faq-answer\">根据每月流量和设备数量选择。基础版适合轻度使用，旗舰版适合重度用户。</div>\n                </div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-question\">2. 流量如何使用？</div>\n                    <div class=\"faq-answer\">每月固定流量在套餐周期内自动消耗。</div>\n                </div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-question\">3. 支持哪些设备？</div>\n                    <div class=\"faq-answer\">电脑手机平板均可安装客户端。</div>\n                </div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-question\">4. 线路质量如何？</div>\n                    <div class=\"faq-answer\">所有节点均经过测试提供高速稳定连接。</div>\n                </div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-question\">5. 如何获取支持？</div>\n                    <div class=\"faq-answer\">旗舰版和团队版提供优先响应。</div>\n                </div>\n            </div>\n        </section>\n    </main>",
+          "hash": "c0a45eebe219cd77c9539e1aeb43cb7053207534dbfbe1ec00cb4b98c7cc3b2d",
+          "seo": {
+            "title": "GuGuEx官网｜GuGuEx机场套餐、客户端与使用说明",
+            "keywords": "GuGuEx,GuGuEx官网,GuGuEx机场,GuGuEx机场官网,机场套餐,机场客户端,机场使用说明",
+            "description": "GuGuEx机场套餐包括基础版、旗舰版和团队版。提供每月流量支持、设备在线和解锁服务。查看GuGuEx客户端信息与使用说明。"
+          },
+          "provider": "deepseek",
+          "model": "grok-4.6",
+          "design": {
+            "no": "8126",
+            "hero": "7 窄栏居左配大面积留白",
+            "palette": "7 石板灰配青色",
+            "nav": "3 首屏内嵌锚点标签",
+            "card": "3 大圆角软阴影",
+            "plans_view": "2 纵向列表逐行展开",
+            "faq_view": "2 编号列表",
+            "tone": "3 简洁利落的短句",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pmtxctx.cn",
+    "host": "p-57338787fb.pmtxctx.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "ff711b0bfd5c71df9a57c0d2b93f7d035253917b80144d3fcd4f933fce718a64",
+    "sitemap.xml": "47a8dcbc15e4b35e264d41d37b0b5a3116b2aa47d2ebc8dff9e41d696d3c3a69",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "1c2404f12a446b6dc424535a46700f33c2036bf27314bcf80d3f2a21e30e8163",
+    "robots.txt": "8871ae0ce611a4904a64ef119612a8f449a6ada1b858e93954f5551806043121",
+    "8f840c3d6f4365daa6f104fd46fde269.txt": "dc142d40f2e04f4f11cc9f9dd9774be407e1226c07618b3ba305438314db32e3"
+  },
+  "revision": "efcc68c94fb599b33d4a0af5975330a799fa0ff882fb6d60b6b91ed4078da89f"
+}
